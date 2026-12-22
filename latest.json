@@ -1,11 +1,11 @@
 {
-  "version": "2.5.3",
-  "tag": "v2.5.3",
-  "filename": "lingxi_sync_v2.5.3.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.3/lingxi_sync_v2.5.3.rbz",
-  "sha256": "794f202f9fa578ea9fef59442742d5159add00e00e4a1abc9b37aede9f1cb110",
+  "version": "2.5.4",
+  "tag": "v2.5.4",
+  "filename": "lingxi_sync_v2.5.4.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.4/lingxi_sync_v2.5.4.rbz",
+  "sha256": "99cb45ac8ef0585badeccba11cd3061f29426950960548b7f464401c1ced60d5",
   "sizeBytes": 72772,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-22T17:42:58+08:00",
-  "notes": "v2.5.3：第一性原理重构总图分工与派发体验：Web 端支持看着 3D 总图直接点楼分工、分组高亮与一键复制微信派发口令，设置弹窗大幅瘦身；SU 插件支持粘贴整段派发口令自动设身份并预选负责楼栋，顶部可直接切换设计师身份。"
+  "publishedAt": "2026-12-22T19:15:48+08:00",
+  "notes": "v2.5.4：重构总图分工交互为极简「先选楼、再指派」模式：点选 3D 楼栋或列表均可自由勾选/取消，彻底移除混淆橡皮擦并隐藏无关顶栏；支持一键批量指派与新成员一步创建指派，常规视图将审批策略归位至待审与设置页。"
 }
