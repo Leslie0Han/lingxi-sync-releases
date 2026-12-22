@@ -1,11 +1,11 @@
 {
-  "version": "2.5.1",
-  "tag": "v2.5.1",
-  "filename": "lingxi_sync_v2.5.1.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.1/lingxi_sync_v2.5.1.rbz",
-  "sha256": "b8d5f8c52d87c290f5e6e51815c050c0fe7a0b29dc86d2f63c11987fed2bba06",
-  "sizeBytes": 70841,
+  "version": "2.5.2",
+  "tag": "v2.5.2",
+  "filename": "lingxi_sync_v2.5.2.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.2/lingxi_sync_v2.5.2.rbz",
+  "sha256": "48fc5453ae4af8bcecce7b7b1fb80d0cf3f8b89a14082c558e55ca4f58dd73a6",
+  "sizeBytes": 71182,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-22T16:38:01+08:00",
-  "notes": "v2.5.1：修复 SU 面板楼栋较多时卡片被纵向裁切的问题，支持折叠基础底图层；打开未绑定项目文件时不再误连上次项目并新增「最近项目一键切换」；含 P0 全量协同与双通道在线更新。"
+  "publishedAt": "2026-12-22T16:46:54+08:00",
+  "notes": "v2.5.2：修复手动点击「检查更新」与后台自动检查并发时状态不刷新的问题，并新增未重启 SketchUp 覆盖安装时的防卡死提示；同时包含 v2.5.1 面板纵向防裁切、底图折叠、最近项目一键切换与 P0 全量协同。"
 }
