@@ -1,11 +1,11 @@
 {
-  "version": "2.4.1",
-  "tag": "v2.4.1",
-  "filename": "lingxi_sync_v2.4.1.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.4.1/lingxi_sync_v2.4.1.rbz",
-  "sha256": "40fddc4dda937092654c5a83b1d673878cee8de031ec1c02adb35c5e2aeffb5f",
-  "sizeBytes": 66603,
+  "version": "2.5.0",
+  "tag": "v2.5.0",
+  "filename": "lingxi_sync_v2.5.0.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.0/lingxi_sync_v2.5.0.rbz",
+  "sha256": "87c7edd5cefeeed11f3b8b9a2dddc0ce1104316d19f6aef47c565fbd2a77b99e",
+  "sizeBytes": 70165,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-22T11:04:53+08:00",
-  "notes": "v2.4.1：新增 SU 双通道在线自动更新（局域网主站秒更 + GitHub Releases SHA-256 校验一键安装），包含冲突另存新稿、未绑定体块一键认领、主干审批保护与编辑锁、轻量心跳与轴测缩略图。"
+  "publishedAt": "2026-12-22T12:03:14+08:00",
+  "notes": "v2.5.0：P0 完成。SU 可另存强排方案（push_scheme），拉取锁定的半透明白体块参考，推送时自动剔除。新增项目成员、楼栋分工与个人范围筛选，支持局域网主站与 GitHub Releases 双通道在线更新。"
 }
