@@ -1,11 +1,11 @@
 {
-  "version": "2.5.2",
-  "tag": "v2.5.2",
-  "filename": "lingxi_sync_v2.5.2.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.2/lingxi_sync_v2.5.2.rbz",
-  "sha256": "48fc5453ae4af8bcecce7b7b1fb80d0cf3f8b89a14082c558e55ca4f58dd73a6",
-  "sizeBytes": 71182,
+  "version": "2.5.3",
+  "tag": "v2.5.3",
+  "filename": "lingxi_sync_v2.5.3.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.5.3/lingxi_sync_v2.5.3.rbz",
+  "sha256": "794f202f9fa578ea9fef59442742d5159add00e00e4a1abc9b37aede9f1cb110",
+  "sizeBytes": 72772,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-22T16:46:54+08:00",
-  "notes": "v2.5.2：修复手动点击「检查更新」与后台自动检查并发时状态不刷新的问题，并新增未重启 SketchUp 覆盖安装时的防卡死提示；同时包含 v2.5.1 面板纵向防裁切、底图折叠、最近项目一键切换与 P0 全量协同。"
+  "publishedAt": "2026-12-22T17:42:58+08:00",
+  "notes": "v2.5.3：第一性原理重构总图分工与派发体验：Web 端支持看着 3D 总图直接点楼分工、分组高亮与一键复制微信派发口令，设置弹窗大幅瘦身；SU 插件支持粘贴整段派发口令自动设身份并预选负责楼栋，顶部可直接切换设计师身份。"
 }
