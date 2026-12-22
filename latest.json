@@ -1,0 +1,11 @@
+{
+  "version": "2.4.1",
+  "tag": "v2.4.1",
+  "filename": "lingxi_sync_v2.4.1.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.4.1/lingxi_sync_v2.4.1.rbz",
+  "sha256": "40fddc4dda937092654c5a83b1d673878cee8de031ec1c02adb35c5e2aeffb5f",
+  "sizeBytes": 66603,
+  "minSuVersion": "22.0",
+  "publishedAt": "2026-12-22T11:04:53+08:00",
+  "notes": "v2.4.1：新增 SU 双通道在线自动更新（局域网主站秒更 + GitHub Releases SHA-256 校验一键安装），包含冲突另存新稿、未绑定体块一键认领、主干审批保护与编辑锁、轻量心跳与轴测缩略图。"
+}
