@@ -1,11 +1,11 @@
 {
-  "version": "2.6.0",
-  "tag": "v2.6.0",
-  "filename": "lingxi_sync_v2.6.0.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.6.0/lingxi_sync_v2.6.0.rbz",
-  "sha256": "2dc6c4478234bbcafdfbb9784c144fc6b7acfdb2777646fa4fe65db10f145792",
-  "sizeBytes": 75039,
+  "version": "2.6.1",
+  "tag": "v2.6.1",
+  "filename": "lingxi_sync_v2.6.1.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.6.1/lingxi_sync_v2.6.1.rbz",
+  "sha256": "3c198098bcff46fbd68b9fa0b5721cb242a7a20a2acddbbe82a558fc87f3a518",
+  "sizeBytes": 79008,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-23T17:57:51+08:00",
-  "notes": "v2.6.0：第一性原理重构 SU 插件面板为极简双标签页（「↓ 拉取模型」与「↑ 提交改动」彻底分离，消除复选框歧义与杂乱选项墙）；白体块参考归位「底图与参考层」并修复旧项目/示范项目原白体块参考无法拉取的问题，提交页内置新手三步引导与方案目标二选一。"
+  "publishedAt": "2026-12-24T18:47:01+08:00",
+  "notes": "v2.6.1：总监在网页审批通过或退回后，SU 插件切窗/心跳自动原地对账升级至「已同步」（无需重新拉取本机已有的最新几何，也不再误弹「一键同步更新」）；修复 M+Ctrl 复制新稿提交待审后仍显示「复制新稿」并被默认重复勾选的问题，新增审批退回自动识别提醒与父子副本待审标记隔离。"
 }
