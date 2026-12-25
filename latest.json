@@ -1,11 +1,11 @@
 {
-  "version": "2.6.1",
-  "tag": "v2.6.1",
-  "filename": "lingxi_sync_v2.6.1.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.6.1/lingxi_sync_v2.6.1.rbz",
-  "sha256": "3c198098bcff46fbd68b9fa0b5721cb242a7a20a2acddbbe82a558fc87f3a518",
-  "sizeBytes": 79008,
+  "version": "2.8.0",
+  "tag": "v2.8.0",
+  "filename": "lingxi_sync_v2.8.0.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.8.0/lingxi_sync_v2.8.0.rbz",
+  "sha256": "9888f7227fd547a147913ffdd384f839225e3a3a1eeaa19cdf3e3af7e37307ac",
+  "sizeBytes": 81185,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-24T18:47:01+08:00",
-  "notes": "v2.6.1：总监在网页审批通过或退回后，SU 插件切窗/心跳自动原地对账升级至「已同步」（无需重新拉取本机已有的最新几何，也不再误弹「一键同步更新」）；修复 M+Ctrl 复制新稿提交待审后仍显示「复制新稿」并被默认重复勾选的问题，新增审批退回自动识别提醒与父子副本待审标记隔离。"
+  "publishedAt": "2026-12-25T15:34:19+08:00",
+  "notes": "v2.8.0：新增网页端「轴测 / 透视」视角切换与全宽「双屏对比」Battle Mode（联动视角并排对比不同方案/多稿版本）；新增「批注模式」支持 Ctrl+V 直接粘贴红笔截图、3D 悬浮缩略气泡与一键飞回批注视角；网页与 SU 插件默认启用极简模式（设置内可一键开启全部专业工具），SU 新增「↗ 网页总图」按钮与「选中即提交」；新增总监口令与标准 OIDC 单点登录权限体系。"
 }
