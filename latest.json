@@ -1,11 +1,11 @@
 {
-  "version": "2.8.0",
-  "tag": "v2.8.0",
-  "filename": "lingxi_sync_v2.8.0.rbz",
-  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.8.0/lingxi_sync_v2.8.0.rbz",
-  "sha256": "9888f7227fd547a147913ffdd384f839225e3a3a1eeaa19cdf3e3af7e37307ac",
-  "sizeBytes": 81185,
+  "version": "2.9.0",
+  "tag": "v2.9.0",
+  "filename": "lingxi_sync_v2.9.0.rbz",
+  "downloadUrl": "https://github.com/Leslie0Han/lingxi-sync-releases/releases/download/v2.9.0/lingxi_sync_v2.9.0.rbz",
+  "sha256": "14eddeeb932e72d9d37866baf209f7e10cb529ca480feed6a00a6df098e08207",
+  "sizeBytes": 86488,
   "minSuVersion": "22.0",
-  "publishedAt": "2026-12-25T15:34:19+08:00",
-  "notes": "v2.8.0：新增网页端「轴测 / 透视」视角切换与全宽「双屏对比」Battle Mode（联动视角并排对比不同方案/多稿版本）；新增「批注模式」支持 Ctrl+V 直接粘贴红笔截图、3D 悬浮缩略气泡与一键飞回批注视角；网页与 SU 插件默认启用极简模式（设置内可一键开启全部专业工具），SU 新增「↗ 网页总图」按钮与「选中即提交」；新增总监口令与标准 OIDC 单点登录权限体系。"
+  "publishedAt": "2026-12-25T16:09:07+08:00",
+  "notes": "v2.9.0：第一性原理重构 SU 插件默认主屏——化繁为简为「↓ 拉取模型」「↑ 提交改动」两大核心卡片、顶部显眼「↗ 网页总图」按钮、选中即提交智能确认与底部 AI 助手扩展预留位（原完整双 Tab 专业图层树 100% 保留可一键切换）；网页端默认升级为 SketchUp 级「透视显示」（含天空地平线、远雾、人视仰望与 35°/45°/60° 视野角调节），并支持一键切换「平行投影」与新增「人视透视」视角。"
 }
